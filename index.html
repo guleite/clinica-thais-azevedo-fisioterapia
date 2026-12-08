@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Thaís Azevedo · Fisioterapia, Pilates e Acupuntura na Asa Norte</title>
+<meta name="description" content="Fisioterapia ortopédica, pélvica, DTM, pós-operatório, pilates, acupuntura, massoterapia e drenagem linfática na Asa Norte, Brasília. Atendimento por horário marcado e mais de 30 convênios.">
+<meta name="theme-color" content="#2b2c2f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- SVG defs: petal geometry from the brand flower -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="petal" d="M100 95 L77 62 L80 31 L100 17 L120 31 L123 62 Z"/>
+    <clipPath id="petalClip" clipPathUnits="userSpaceOnUse">
+      <path d="M100 95 L77 62 L80 31 L100 17 L120 31 L123 62 Z"/>
+    </clipPath>
+    <path id="spike" d="M100 100 L97.6 74 L100 66 L102.4 74 Z"/>
+    <symbol id="flower" viewBox="0 0 200 200">
+      <g fill="currentColor">
+        <use href="#petal"/>
+        <use href="#petal" transform="rotate(72 100 100)"/>
+        <use href="#petal" transform="rotate(144 100 100)"/>
+        <use href="#petal" transform="rotate(216 100 100)"/>
+        <use href="#petal" transform="rotate(288 100 100)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg viewBox="0 0 200 200" class="loader__flower">
+    <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round">
+      <use href="#petal"/><use href="#petal" transform="rotate(72 100 100)"/><use href="#petal" transform="rotate(144 100 100)"/><use href="#petal" transform="rotate(216 100 100)"/><use href="#petal" transform="rotate(288 100 100)"/>
+    </g>
+  </svg>
+  <span class="loader__word">Saúde e bem-estar</span>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <a href="#inicio" class="brand" aria-label="Clínica Thaís Azevedo — início">
+    <svg class="brand__mark" viewBox="0 0 200 200"><use href="#flower"/></svg>
+    <span class="brand__text"><small>Clínica</small><strong>Thaís Azevedo</strong><em>Fisioterapia</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#especialidades">Especialidades</a>
+    <a href="#primeira-consulta">Primeira consulta</a>
+    <a href="#convenios">Convênios</a>
+    <a href="#espaco">O espaço</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#visita">Visita</a>
+    <button class="btn btn--gold nav__cta" data-open-form>Agendar avaliação</button>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__grain"></div>
+  <div class="hero__copy">
+    <p class="eyebrow reveal">Asa Norte · Brasília — Avenida 102</p>
+    <h1 class="hero__title">
+      <span class="line"><span>Cuidar do corpo</span></span>
+      <span class="line"><span>é um gesto de</span></span>
+      <span class="line"><span><em>precisão</em> e afeto.</span></span>
+    </h1>
+    <p class="hero__lead reveal">Fisioterapia ortopédica, pélvica e na DTM, pós-operatório, pilates, acupuntura e massoterapia — com horário marcado, atendimento individual e o tempo que o seu corpo pede.</p>
+    <div class="hero__actions reveal">
+      <button class="btn btn--gold" data-open-form><span>Agendar minha avaliação</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a href="#especialidades" class="btn btn--line">Conhecer as especialidades</a>
+    </div>
+    <ul class="hero__facts reveal">
+      <li><strong data-count="1000" data-prefix="+">0</strong><span>atendimentos por mês</span></li>
+      <li><strong data-count="32">0</strong><span>convênios aceitos</span></li>
+      <li><strong>07h–20h</strong><span>de segunda a sexta</span></li>
+    </ul>
+  </div>
+
+  <div class="hero__bloom" id="heroBloom">
+    <svg viewBox="0 0 200 200" class="bloom" role="img" aria-label="Flor da marca com as cinco especialidades">
+      <g class="bloom__rot" id="bloomRot">
+        <g transform="rotate(0 100 100)"><g class="bpetal" data-label="Fisioterapia Ortopédica" style="--i:0"><g clip-path="url(#petalClip)"><image href="assets/img/mobilidade.webp" x="46" y="6" width="108" height="108" preserveAspectRatio="xMidYMid slice"/></g><use href="#petal" class="bpetal__edge"/></g></g>
+        <g transform="rotate(72 100 100)"><g class="bpetal" data-label="Fisioterapia Pélvica" style="--i:1"><g clip-path="url(#petalClip)"><image href="assets/img/sala-pelvica.webp" x="46" y="6" width="108" height="108" preserveAspectRatio="xMidYMid slice" transform="rotate(-72 100 57)"/></g><use href="#petal" class="bpetal__edge"/></g></g>
+        <g transform="rotate(144 100 100)"><g class="bpetal" data-label="Fisioterapia na DTM" style="--i:2"><g clip-path="url(#petalClip)"><image href="assets/img/dtm.webp" x="46" y="6" width="108" height="108" preserveAspectRatio="xMidYMid slice" transform="rotate(-144 100 57)"/></g><use href="#petal" class="bpetal__edge"/></g></g>
+        <g transform="rotate(216 100 100)"><g class="bpetal" data-label="Pilates" style="--i:3"><g clip-path="url(#petalClip)"><image href="assets/img/pilates.webp" x="46" y="6" width="108" height="108" preserveAspectRatio="xMidYMid slice" transform="rotate(-216 100 57)"/></g><use href="#petal" class="bpetal__edge"/></g></g>
+        <g transform="rotate(288 100 100)"><g class="bpetal" data-label="Acupuntura" style="--i:4"><g clip-path="url(#petalClip)"><image href="assets/img/sala-acupuntura.webp" x="46" y="6" width="108" height="108" preserveAspectRatio="xMidYMid slice" transform="rotate(-288 100 57)"/></g><use href="#petal" class="bpetal__edge"/></g></g>
+        <g class="bloom__spikes">
+          <use href="#spike" transform="rotate(36 100 100)"/><use href="#spike" transform="rotate(108 100 100)"/><use href="#spike" transform="rotate(180 100 100)"/><use href="#spike" transform="rotate(252 100 100)"/><use href="#spike" transform="rotate(324 100 100)"/>
+        </g>
+      </g>
+      <circle cx="100" cy="100" r="99" class="bloom__ring"/>
+    </svg>
+    <p class="bloom__caption" id="bloomCaption" aria-live="polite">Cinco pétalas · mais de cinco especialidades</p>
+  </div>
+
+  <a href="#manifesto" class="hero__scroll" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Fisioterapia Ortopédica</span><i></i><span>Fisioterapia Pélvica</span><i></i><span>DTM</span><i></i><span>Pós-operatório</span><i></i><span>Pilates</span><i></i><span>Acupuntura</span><i></i><span>Massoterapia</span><i></i><span>Drenagem Linfática</span><i></i>
+    <span>Fisioterapia Ortopédica</span><i></i><span>Fisioterapia Pélvica</span><i></i><span>DTM</span><i></i><span>Pós-operatório</span><i></i><span>Pilates</span><i></i><span>Acupuntura</span><i></i><span>Massoterapia</span><i></i><span>Drenagem Linfática</span><i></i>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto__inner">
+    <p class="eyebrow">Nossa origem</p>
+    <p class="manifesto__text" id="manifestoText">Nasceu de um sonho — um projeto que levou dez anos para sair do papel. Hoje são mais de mil atendimentos por mês, e cada um deles recebe o mesmo cuidado do primeiro: escuta atenta, avaliação individual e um plano pensado para a sua vida, não para uma ficha.</p>
+    <div class="manifesto__sign">
+      <span class="script">Thaís Azevedo</span>
+      <span class="manifesto__role">Fisioterapeuta responsável</span>
+    </div>
+  </div>
+  <svg class="manifesto__ghost" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower"/></svg>
+</section>
+
+<!-- ESPECIALIDADES: a flor interativa -->
+<section class="petals" id="especialidades">
+  <header class="section-head">
+    <p class="eyebrow">Especialidades</p>
+    <h2>Cinco pétalas.<br><em>Mais de cinco cuidados.</em></h2>
+    <p class="section-head__lead">A flor da nossa marca virou mapa. Toque em uma pétala para conhecer cada especialidade — e no centro, os cuidados que completam o tratamento.</p>
+  </header>
+
+  <div class="petals__stage">
+    <div class="petals__flowerwrap">
+      <svg viewBox="0 0 200 200" class="pflower" id="pflower">
+        <g id="pflowerRot" class="pflower__rot">
+          <g class="ppetal" data-k="0" transform="rotate(0 100 100)" tabindex="0" role="button" aria-label="Fisioterapia Ortopédica e Pós-operatório"><use href="#petal"/><text x="100" y="52">01</text></g>
+          <g class="ppetal" data-k="1" transform="rotate(72 100 100)" tabindex="0" role="button" aria-label="Fisioterapia Pélvica"><use href="#petal"/><text x="100" y="52">02</text></g>
+          <g class="ppetal" data-k="2" transform="rotate(144 100 100)" tabindex="0" role="button" aria-label="Fisioterapia na DTM"><use href="#petal"/><text x="100" y="52">03</text></g>
+          <g class="ppetal" data-k="3" transform="rotate(216 100 100)" tabindex="0" role="button" aria-label="Pilates"><use href="#petal"/><text x="100" y="52">04</text></g>
+          <g class="ppetal" data-k="4" transform="rotate(288 100 100)" tabindex="0" role="button" aria-label="Acupuntura"><use href="#petal"/><text x="100" y="52">05</text></g>
+          <g class="pflower__spikes"><use href="#spike" transform="rotate(36 100 100)"/><use href="#spike" transform="rotate(108 100 100)"/><use href="#spike" transform="rotate(180 100 100)"/><use href="#spike" transform="rotate(252 100 100)"/><use href="#spike" transform="rotate(324 100 100)"/></g>
+        </g>
+        <g class="pcenter" data-k="5" tabindex="0" role="button" aria-label="Massoterapia e Drenagem linfática"><circle cx="100" cy="100" r="11"/><circle cx="100" cy="100" r="3.2" class="pcenter__dot"/></g>
+        <circle cx="100" cy="100" r="98" class="pflower__orbit"/>
+        <circle cx="100" cy="2" r="2.4" class="pflower__pointer"/>
+      </svg>
+    </div>
+
+    <div class="petals__tabs" role="tablist" aria-label="Especialidades">
+      <button role="tab" data-k="0">Ortopédica</button>
+      <button role="tab" data-k="1">Pélvica</button>
+      <button role="tab" data-k="2">DTM</button>
+      <button role="tab" data-k="3">Pilates</button>
+      <button role="tab" data-k="4">Acupuntura</button>
+      <button role="tab" data-k="5">Massoterapia</button>
+    </div>
+
+    <article class="petals__panel" id="petalPanel" aria-live="polite">
+      <div class="petals__media"><img id="ppImg" src="assets/img/mobilidade.webp" alt="" loading="lazy"></div>
+      <div class="petals__body">
+        <p class="petals__count"><span id="ppNum">01</span> / 06</p>
+        <h3 id="ppTitle">Fisioterapia Ortopédica &amp; Pós-operatório</h3>
+        <p id="ppText"></p>
+        <p class="petals__for-label">Indicado para</p>
+        <ul class="petals__for" id="ppFor"></ul>
+        <button class="btn btn--dark" id="ppCta" data-open-form><span>Quero agendar esta especialidade</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PRIMEIRA CONSULTA -->
+<section class="first" id="primeira-consulta">
+  <div class="first__intro">
+    <p class="eyebrow">Sua primeira consulta</p>
+    <h2>Chegar preparado<br><em>é metade do caminho.</em></h2>
+    <p>Escolha como será o seu atendimento e veja exatamente o que acontece — do primeiro contato até a avaliação.</p>
+    <div class="switch" role="tablist" aria-label="Tipo de atendimento">
+      <button role="tab" class="is-on" data-mode="convenio">Pelo convênio</button>
+      <button role="tab" data-mode="particular">Particular</button>
+      <span class="switch__thumb"></span>
+    </div>
+  </div>
+
+  <ol class="steps" id="steps">
+    <li class="step" style="--d:0">
+      <span class="step__n">1</span>
+      <h3 data-convenio="Fale com a recepção" data-particular="Fale com a recepção">Fale com a recepção</h3>
+      <p data-convenio="Pelo WhatsApp ou telefone. Contamos qual especialidade é a mais indicada e quais documentos separar." data-particular="Pelo WhatsApp ou telefone. Contamos qual especialidade é a mais indicada para o seu caso.">Pelo WhatsApp ou telefone. Contamos qual especialidade é a mais indicada e quais documentos separar.</p>
+    </li>
+    <li class="step" style="--d:1">
+      <span class="step__n">2</span>
+      <h3 data-convenio="Envie seus documentos" data-particular="Escolha seu horário">Envie seus documentos</h3>
+      <p data-convenio="Documento com foto, carteirinha do convênio e pedido médico. Nós cuidamos da autorização junto ao plano." data-particular="Sem burocracia: o agendamento é direto, no período que funciona melhor para você — das 07h às 20h.">Documento com foto, carteirinha do convênio e pedido médico. Nós cuidamos da autorização junto ao plano.</p>
+    </li>
+    <li class="step" style="--d:2">
+      <span class="step__n">3</span>
+      <h3 data-convenio="Avaliação agendada" data-particular="Venha com roupa leve">Avaliação agendada</h3>
+      <p data-convenio="Com a autorização liberada, marcamos sua avaliação em horário exclusivo — sem fila e sem espera." data-particular="Bermuda, legging ou top sob a blusa. Assim avaliamos movimento e postura com conforto.">Com a autorização liberada, marcamos sua avaliação em horário exclusivo — sem fila e sem espera.</p>
+    </li>
+    <li class="step" style="--d:3">
+      <span class="step__n">4</span>
+      <h3 data-convenio="Venha com roupa leve" data-particular="Seu plano de tratamento">Venha com roupa leve</h3>
+      <p data-convenio="Bermuda, legging ou top sob a blusa. Assim avaliamos movimento e postura com conforto." data-particular="Ao final da avaliação você sai com objetivos claros, frequência sugerida e o próximo passo definido.">Bermuda, legging ou top sob a blusa. Assim avaliamos movimento e postura com conforto.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- CONVÊNIOS -->
+<section class="plans" id="convenios">
+  <div class="plans__head">
+    <p class="eyebrow">Convênios</p>
+    <h2>Seu plano <em>está aqui?</em></h2>
+    <p>Atendemos 32 convênios. Digite o nome do seu para conferir em segundos.</p>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" id="planSearch" placeholder="Ex.: GDF Saúde, Postal, STF…" autocomplete="off" aria-label="Buscar convênio">
+    </label>
+    <p class="search__result" id="planResult" aria-live="polite">&nbsp;</p>
+  </div>
+  <ul class="plans__list" id="planList"></ul>
+</section>
+
+<!-- ESPAÇO -->
+<section class="space" id="espaco">
+  <header class="section-head section-head--light">
+    <p class="eyebrow">O espaço</p>
+    <h2>Mármore claro, luz suave<br><em>e nenhuma pressa.</em></h2>
+    <p class="section-head__lead">Na Avenida 102 da Asa Norte, cada sala foi pensada para um tipo de cuidado. Clique nas fotos para folhear.</p>
+  </header>
+  <div class="deck" id="deck">
+    <figure class="card"><img src="assets/img/entrada.webp" alt="Entrada envidraçada da Clínica Thaís Azevedo" loading="lazy"><figcaption>Recepção</figcaption></figure>
+    <figure class="card"><img src="assets/img/studio.webp" alt="Studio de pilates e mobilidade com equipamentos" loading="lazy"><figcaption>Studio de mobilidade</figcaption></figure>
+    <figure class="card"><img src="assets/img/sala-pelvica.webp" alt="Sala de fisioterapia pélvica" loading="lazy"><figcaption>Sala de fisioterapia pélvica</figcaption></figure>
+    <figure class="card"><img src="assets/img/sala-acupuntura.webp" alt="Sala de acupuntura" loading="lazy"><figcaption>Sala de acupuntura</figcaption></figure>
+    <figure class="card"><img src="assets/img/avenida102.webp" alt="Fachada da clínica na Avenida 102" loading="lazy"><figcaption>Avenida 102 · Asa Norte</figcaption></figure>
+  </div>
+  <div class="deck__ctrl">
+    <button class="round" id="deckPrev" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <span id="deckCount">01 / 05</span>
+    <button class="round" id="deckNext" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- THAÍS + HASTE -->
+<section class="founder" id="thais">
+  <div class="founder__photo">
+    <img src="assets/img/thais.webp" alt="Thaís Azevedo, fisioterapeuta responsável, na recepção da clínica" loading="lazy">
+    <svg class="founder__mark" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower"/></svg>
+  </div>
+  <div class="founder__copy">
+    <p class="eyebrow">Quem conduz</p>
+    <h2>Thaís Azevedo</h2>
+    <p class="founder__role">Fisioterapeuta responsável · Formada pela UniCeub</p>
+    <p>Desde 2008 dedicada à fisioterapia, com atuação marcante em saúde da mulher e pilates. Ao lado de Thiago Azevedo, transformou um sonho antigo em uma clínica que une técnica, acolhimento e pontualidade.</p>
+
+    <div class="stem" id="stem">
+      <svg class="stem__line" viewBox="0 0 4 400" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="0" x2="2" y2="400"/></svg>
+      <div class="stem__node"><span class="bud"></span><strong>2008</strong><p>Graduação em Fisioterapia pela UniCeub.</p></div>
+      <div class="stem__node"><span class="bud"></span><strong>10 anos</strong><p>De planejamento até a clínica sair do papel.</p></div>
+      <div class="stem__node"><span class="bud"></span><strong>Asa Norte</strong><p>Uma clínica própria na Avenida 102, com salas dedicadas a cada especialidade.</p></div>
+      <div class="stem__node"><span class="bud"></span><strong>Hoje</strong><p>Mais de mil atendimentos por mês e uma equipe multidisciplinar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="values">
+  <div class="values__row">
+    <div class="value reveal"><span class="value__k">Missão</span><p>Prover, com excelência, fisioterapia, pilates e acupuntura humanizados — para que a vida seja apreciada com saúde.</p></div>
+    <div class="value reveal"><span class="value__k">Visão</span><p>Ser a clínica mais recomendada pelo atendimento de excelência.</p></div>
+    <div class="value reveal"><span class="value__k">Valores</span><p>Compromisso com o paciente, respeito e honestidade.</p></div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="team" id="equipe">
+  <header class="section-head">
+    <p class="eyebrow">Equipe</p>
+    <h2>Pessoas que <em>sabem seu nome.</em></h2>
+    <p class="section-head__lead">Da recepção ao atendimento, uma equipe que acompanha cada etapa do seu tratamento.</p>
+  </header>
+  <div class="strip" id="strip">
+    <figure class="person"><img src="assets/img/equipe-thiago.webp" alt="Thiago Azevedo" loading="lazy"><figcaption><strong>Thiago Azevedo</strong><span>CEO &amp; Administrador</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-alicia.webp" alt="Alicia Couto" loading="lazy"><figcaption><strong>Alicia Couto</strong><span>Fisioterapeuta</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-mirele.webp" alt="Mirele Sousa" loading="lazy"><figcaption><strong>Mirele Sousa</strong><span>Fisioterapeuta</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-cintia.webp" alt="Cintia Torres" loading="lazy"><figcaption><strong>Cintia Torres</strong><span>Aux. de enfermagem &amp; Massoterapeuta</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-andreza.webp" alt="Andreza Souza" loading="lazy"><figcaption><strong>Andreza Souza</strong><span>Gerência</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-neide.webp" alt="Neide Silva" loading="lazy"><figcaption><strong>Neide Silva</strong><span>Recepção</span></figcaption></figure>
+    <figure class="person"><img src="assets/img/equipe-amanda.webp" alt="Amanda Guimarães" loading="lazy"><figcaption><strong>Amanda Guimarães</strong><span>Recepção</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- VISITA: relógio ao vivo -->
+<section class="visit" id="visita">
+  <div class="visit__clock">
+    <svg viewBox="0 0 240 240" class="dial" id="dial" aria-hidden="true">
+      <circle cx="120" cy="120" r="104" class="dial__track"/>
+      <path id="dialArc" class="dial__open"/>
+      <g id="dialTicks"></g>
+      <g id="dialHand" class="dial__hand"><line x1="120" y1="46" x2="120" y2="24"/><circle cx="120" cy="24" r="5"/></g>
+    </svg>
+    <div class="dial__center">
+      <span class="dial__time" id="dialTime">--:--</span>
+      <span class="dial__status" id="dialStatus">Horário de Brasília</span>
+    </div>
+  </div>
+
+  <div class="visit__info">
+    <p class="eyebrow">Visite a clínica</p>
+    <h2>Seu horário<br><em>é só seu.</em></h2>
+    <p class="visit__note">Atendimento exclusivamente por horário marcado — sem sala de espera cheia, sem atraso em cadeia.</p>
+    <dl class="visit__list">
+      <div><dt>Endereço</dt><dd>SHCN EQN 102/103, Avenida 102 — Térreo<br>Asa Norte, Brasília – DF · 70722-400</dd></div>
+      <div><dt>Horário</dt><dd>Segunda a sexta, das 07h às 20h<br>Sábado e domingo: fechado</dd></div>
+      <div><dt>Contato</dt><dd><a href="tel:+5561991390797">(61) 99139-0797</a><br><a href="mailto:clinicathaisazevedo@gmail.com">clinicathaisazevedo@gmail.com</a></dd></div>
+    </dl>
+    <div class="visit__actions">
+      <button class="btn btn--gold" data-open-form><span>Agendar pelo WhatsApp</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Thais+Azevedo+Fisioterapia+Avenida+102" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+  </div>
+
+  <div class="visit__map">
+    <iframe title="Mapa da Clínica Thaís Azevedo" src="https://www.google.com/maps?q=-15.7802668,-47.8822077&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <svg class="final__flower" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width=".6" stroke-linejoin="round"><use href="#petal"/><use href="#petal" transform="rotate(72 100 100)"/><use href="#petal" transform="rotate(144 100 100)"/><use href="#petal" transform="rotate(216 100 100)"/><use href="#petal" transform="rotate(288 100 100)"/></g>
+  </svg>
+  <p class="eyebrow">Saúde e bem-estar</p>
+  <h2>O próximo movimento<br><em>começa com uma conversa.</em></h2>
+  <p>Responda quatro perguntas rápidas e fale direto com a recepção, já com tudo encaminhado.</p>
+  <button class="btn btn--gold btn--xl" data-open-form><span>Começar agora</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <svg class="brand__mark" viewBox="0 0 200 200"><use href="#flower"/></svg>
+    <p><strong>Clínica Thaís Azevedo</strong><br>Fisioterapia · Saúde e bem-estar</p>
+  </div>
+  <div class="footer__links">
+    <a href="https://www.instagram.com/clinicathaisazevedo/" target="_blank" rel="noopener">Instagram</a>
+    <a href="tel:+5561991390797">(61) 99139-0797</a>
+    <a href="mailto:clinicathaisazevedo@gmail.com">E-mail</a>
+  </div>
+  <p class="footer__legal">© <span id="year"></span> Clínica Thaís Azevedo · Asa Norte, Brasília – DF</p>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<button class="wa-float" data-open-form aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg>
+  <span>Agendar pelo WhatsApp</span>
+</button>
+
+<!-- FORM MODAL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal__veil" data-close></div>
+  <div class="modal__box">
+    <button class="modal__close" data-close aria-label="Fechar">×</button>
+
+    <div class="modal__top">
+      <svg viewBox="0 0 200 200" class="progress-flower" id="progressFlower" aria-hidden="true">
+        <g stroke-linejoin="round">
+          <use href="#petal" class="pf" data-p="0"/>
+          <use href="#petal" class="pf" data-p="1" transform="rotate(72 100 100)"/>
+          <use href="#petal" class="pf" data-p="2" transform="rotate(144 100 100)"/>
+          <use href="#petal" class="pf" data-p="3" transform="rotate(216 100 100)"/>
+          <use href="#petal" class="pf" data-p="4" transform="rotate(288 100 100)"/>
+        </g>
+      </svg>
+      <div>
+        <p class="modal__step" id="modalStep">Etapa 1 de 4</p>
+        <h2 id="modalTitle">Vamos encontrar seu horário</h2>
+      </div>
+    </div>
+
+    <form id="leadForm" novalidate>
+      <!-- 1 -->
+      <fieldset class="fstep is-active" data-step="0">
+        <legend>O que você procura?</legend>
+        <div class="choices" data-name="servico">
+          <label><input type="radio" name="servico" value="Fisioterapia Ortopédica / Pós-operatório"><span>Ortopédica ou pós-operatório</span></label>
+          <label><input type="radio" name="servico" value="Fisioterapia Pélvica"><span>Fisioterapia pélvica</span></label>
+          <label><input type="radio" name="servico" value="Fisioterapia na DTM"><span>DTM · mandíbula</span></label>
+          <label><input type="radio" name="servico" value="Pilates"><span>Pilates</span></label>
+          <label><input type="radio" name="servico" value="Acupuntura"><span>Acupuntura</span></label>
+          <label><input type="radio" name="servico" value="Massoterapia / Drenagem linfática"><span>Massoterapia ou drenagem</span></label>
+          <label class="wide"><input type="radio" name="servico" value="Ainda não sei — quero orientação"><span>Ainda não sei, quero orientação</span></label>
+        </div>
+      </fieldset>
+      <!-- 2 -->
+      <fieldset class="fstep" data-step="1">
+        <legend>Qual é o seu momento?</legend>
+        <div class="choices" data-name="momento">
+          <label><input type="radio" name="momento" value="Dor ou desconforto recente (até 1 mês)"><span>Dor recente, até 1 mês</span></label>
+          <label><input type="radio" name="momento" value="Dor ou desconforto há meses"><span>Sinto há meses</span></label>
+          <label><input type="radio" name="momento" value="Recuperação pós-cirúrgica"><span>Estou no pós-operatório</span></label>
+          <label><input type="radio" name="momento" value="Prevenção, postura e bem-estar"><span>Prevenção e bem-estar</span></label>
+        </div>
+      </fieldset>
+      <!-- 3 -->
+      <fieldset class="fstep" data-step="2">
+        <legend>Como prefere ser atendido?</legend>
+        <div class="choices" data-name="pagamento">
+          <label><input type="radio" name="pagamento" value="Convênio"><span>Pelo convênio</span></label>
+          <label><input type="radio" name="pagamento" value="Particular"><span>Particular</span></label>
+        </div>
+        <div class="cond" id="condConvenio" hidden>
+          <label class="field">
+            <span>Qual convênio?</span>
+            <select name="convenio" id="convenioSelect"><option value="">Selecione</option></select>
+          </label>
+          <p class="mini-legend">Você já tem pedido médico?</p>
+          <div class="choices choices--row" data-name="pedido">
+            <label><input type="radio" name="pedido" value="Sim"><span>Sim</span></label>
+            <label><input type="radio" name="pedido" value="Ainda não"><span>Ainda não</span></label>
+          </div>
+        </div>
+      </fieldset>
+      <!-- 4 -->
+      <fieldset class="fstep" data-step="3">
+        <legend>Para finalizar</legend>
+        <p class="mini-legend">Melhor período para você</p>
+        <div class="choices choices--row" data-name="periodo">
+          <label><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="periodo" value="Noite (até 20h)"><span>Noite</span></label>
+        </div>
+        <label class="field"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+        <label class="field"><span>WhatsApp</span><input type="tel" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(61) 90000-0000"></label>
+      </fieldset>
+
+      <p class="form-error" id="formError" aria-live="assertive"></p>
+
+      <div class="form-nav">
+        <button type="button" class="btn btn--line btn--sm" id="prevBtn">Voltar</button>
+        <button type="button" class="btn btn--gold btn--sm" id="nextBtn"><span>Continuar</span></button>
+      </div>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <svg viewBox="0 0 120 120" class="done__check" aria-hidden="true">
+        <circle cx="60" cy="60" r="52"/>
+        <path d="M38 62l15 15 30-33"/>
+      </svg>
+      <h2>Tudo certo<span id="doneName"></span>!</h2>
+      <p>Suas respostas foram enviadas para o WhatsApp da clínica. Se a conversa não abriu, use o botão abaixo.</p>
+      <div class="done__actions">
+        <a class="btn btn--gold" id="waAgain" href="#" target="_blank" rel="noopener"><span>Ir para o WhatsApp novamente</span></a>
+        <button class="btn btn--line" id="redo" type="button">Refazer formulário</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
